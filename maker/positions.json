@@ -3880,11 +3880,11 @@
   "inv": -43
  },
  "KXHIGHDEN-26DEC12-B36.5": {
-  "cash": -17.36,
+  "cash": -17.77,
   "city": "Denver",
-  "contracts": 205,
+  "contracts": 206,
   "day": "2026-12-12",
-  "inv": 25
+  "inv": 26
  },
  "KXHIGHDEN-26DEC12-T37": {
   "cash": 0.77,
@@ -39738,11 +39738,11 @@
   "inv": 10
  },
  "KXHIGHTTTN-26DEC12-B46.5": {
-  "cash": 4.73,
+  "cash": 4.96,
   "city": "Trenton, NJ",
-  "contracts": 22,
+  "contracts": 23,
   "day": "2026-12-12",
-  "inv": -22
+  "inv": -23
  },
  "KXHIGHTTTN-26DEC12-B48.5": {
   "cash": 3.11,
