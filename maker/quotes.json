@@ -1,73 +1,43 @@
 {
- "KXHIGHAUS-26DEC12-B76.5": {
-  "ask": 0.18,
-  "bid": 0.16,
-  "city": "Austin",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.17,
-  "ts": 1797073106
- },
- "KXHIGHMIA-26DEC12-B77.5": {
-  "ask": null,
-  "bid": 0.45,
-  "city": "Miami",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.455,
-  "ts": 1797073106
- },
  "KXHIGHPHIL-26DEC12-B48.5": {
-  "ask": 0.51,
-  "bid": 0.5,
+  "ask": 0.48,
+  "bid": 0.44,
   "city": "Philadelphia",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.505,
-  "ts": 1797073106
+  "mid": 0.46,
+  "ts": 1797073447
  },
  "KXHIGHPHIL-26DEC12-B50.5": {
-  "ask": 0.5,
-  "bid": 0.47,
+  "ask": 0.52,
+  "bid": 0.48,
   "city": "Philadelphia",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.485,
-  "ts": 1797073106
+  "mid": 0.5,
+  "ts": 1797073447
  },
  "KXHIGHTATL-26DEC12-B57.5": {
-  "ask": null,
-  "bid": 0.22,
+  "ask": 0.21,
+  "bid": 0.2,
   "city": "Atlanta",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.225,
-  "ts": 1797073106
+  "mid": 0.205,
+  "ts": 1797073447
  },
  "KXHIGHTDAL-26DEC12-B74.5": {
-  "ask": 0.35,
-  "bid": 0.34,
+  "ask": 0.33,
+  "bid": 0.31,
   "city": "Dallas",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.345,
-  "ts": 1797073106
- },
- "KXHIGHTDAL-26DEC12-B76.5": {
-  "ask": 0.59,
-  "bid": 0.58,
-  "city": "Dallas",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.585,
-  "ts": 1797073106
+  "mid": 0.32,
+  "ts": 1797073447
  },
  "KXHIGHTEWR-26DEC12-B47.5": {
   "ask": 0.07,
@@ -77,7 +47,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.06,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTEWR-26DEC12-B49.5": {
   "ask": null,
@@ -86,18 +56,18 @@
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.765,
-  "ts": 1797073106
+  "mid": 0.775,
+  "ts": 1797073447
  },
  "KXHIGHTEWR-26DEC12-B51.5": {
   "ask": 0.17,
-  "bid": 0.12,
+  "bid": 0.11,
   "city": "Newark, NJ (EWR)",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.145,
-  "ts": 1797073106
+  "mid": 0.14,
+  "ts": 1797073447
  },
  "KXHIGHTHOU-26DEC12-B75.5": {
   "ask": 0.33,
@@ -107,47 +77,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.32,
-  "ts": 1797073106
- },
- "KXHIGHTHOU-26DEC12-B77.5": {
-  "ask": 0.37,
-  "bid": 0.36,
-  "city": "Houston",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.365,
-  "ts": 1797073106
- },
- "KXHIGHTHOU-26DEC12-B79.5": {
-  "ask": 0.14,
-  "bid": 0.12,
-  "city": "Houston",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.13,
-  "ts": 1797073106
- },
- "KXHIGHTLV-26DEC12-B53.5": {
-  "ask": 0.61,
-  "bid": 0.6,
-  "city": "Las Vegas",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.605,
-  "ts": 1797073106
- },
- "KXHIGHTLV-26DEC12-B55.5": {
-  "ask": 0.34,
-  "bid": 0.33,
-  "city": "Las Vegas",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.335,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTMIN-26DEC12-B39.5": {
   "ask": null,
@@ -157,17 +87,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.695,
-  "ts": 1797073106
- },
- "KXHIGHTMIN-26DEC12-B41.5": {
-  "ask": 0.3,
-  "bid": 0.29,
-  "city": "Minneapolis",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.295,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTNOLA-26DEC12-B64.5": {
   "ask": 0.06,
@@ -177,27 +97,57 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.055,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTNOLA-26DEC12-B66.5": {
   "ask": 0.29,
-  "bid": 0.26,
+  "bid": 0.28,
   "city": "New Orleans",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.275,
-  "ts": 1797073106
+  "mid": 0.285,
+  "ts": 1797073447
  },
  "KXHIGHTNOLA-26DEC12-B68.5": {
   "ask": 0.47,
-  "bid": 0.44,
+  "bid": 0.43,
   "city": "New Orleans",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.455,
-  "ts": 1797073106
+  "mid": 0.45,
+  "ts": 1797073447
+ },
+ "KXHIGHTNOLA-26DEC12-B70.5": {
+  "ask": 0.22,
+  "bid": 0.19,
+  "city": "New Orleans",
+  "day": "2026-12-12",
+  "left_ask": 10,
+  "left_bid": 10,
+  "mid": 0.205,
+  "ts": 1797073447
+ },
+ "KXHIGHTOKC-26DEC12-B54.5": {
+  "ask": 0.31,
+  "bid": 0.3,
+  "city": "Oklahoma City",
+  "day": "2026-12-12",
+  "left_ask": 10,
+  "left_bid": 10,
+  "mid": 0.305,
+  "ts": 1797073447
+ },
+ "KXHIGHTOKC-26DEC12-B56.5": {
+  "ask": null,
+  "bid": 0.6,
+  "city": "Oklahoma City",
+  "day": "2026-12-12",
+  "left_ask": 10,
+  "left_bid": 10,
+  "mid": 0.605,
+  "ts": 1797073447
  },
  "KXHIGHTPHX-26DEC12-B68.5": {
   "ask": 0.79,
@@ -207,7 +157,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.785,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTSAN-26DEC12-B67.5": {
   "ask": 0.38,
@@ -217,7 +167,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.355,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTSAN-26DEC12-B69.5": {
   "ask": 0.61,
@@ -227,7 +177,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.57,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTSAN-26DEC12-B71.5": {
   "ask": 0.07,
@@ -237,47 +187,37 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.055,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTSATX-26DEC12-B74.5": {
   "ask": 0.41,
-  "bid": 0.39,
+  "bid": 0.4,
   "city": "San Antonio",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.4,
-  "ts": 1797073106
+  "mid": 0.405,
+  "ts": 1797073447
  },
  "KXHIGHTSDF-26DEC12-B56.5": {
-  "ask": 0.12,
-  "bid": 0.11,
+  "ask": 0.1,
+  "bid": 0.07,
   "city": "Louisville",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.115,
-  "ts": 1797073106
- },
- "KXHIGHTSDF-26DEC12-B58.5": {
-  "ask": 0.52,
-  "bid": 0.44,
-  "city": "Louisville",
-  "day": "2026-12-12",
-  "left_ask": 10,
-  "left_bid": 10,
-  "mid": 0.48,
-  "ts": 1797073106
+  "mid": 0.085,
+  "ts": 1797073447
  },
  "KXHIGHTSDF-26DEC12-B60.5": {
-  "ask": 0.32,
-  "bid": 0.29,
+  "ask": 0.38,
+  "bid": 0.36,
   "city": "Louisville",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.305,
-  "ts": 1797073106
+  "mid": 0.37,
+  "ts": 1797073447
  },
  "KXHIGHTSEA-26DEC12-B43.5": {
   "ask": null,
@@ -287,7 +227,7 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.77,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTSFO-26DEC12-B57.5": {
   "ask": 0.77,
@@ -297,17 +237,17 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.765,
-  "ts": 1797073106
+  "ts": 1797073447
  },
  "KXHIGHTTTN-26DEC12-B46.5": {
-  "ask": 0.23,
-  "bid": 0.19,
+  "ask": 0.22,
+  "bid": 0.18,
   "city": "Trenton, NJ",
   "day": "2026-12-12",
   "left_ask": 10,
   "left_bid": 10,
-  "mid": 0.21,
-  "ts": 1797073106
+  "mid": 0.2,
+  "ts": 1797073447
  },
  "KXHIGHTTTN-26DEC12-B48.5": {
   "ask": 0.78,
@@ -317,6 +257,6 @@
   "left_ask": 10,
   "left_bid": 10,
   "mid": 0.77,
-  "ts": 1797073106
+  "ts": 1797073447
  }
 }
