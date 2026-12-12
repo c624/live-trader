@@ -15189,11 +15189,11 @@
   "inv": 2
  },
  "KXHIGHTDAL-26DEC12-B74.5": {
-  "cash": 13.29,
+  "cash": 15.06,
   "city": "Dallas",
-  "contracts": 87,
+  "contracts": 92,
   "day": "2026-12-12",
-  "inv": -29
+  "inv": -34
  },
  "KXHIGHTDAL-26DEC12-B76.5": {
   "cash": 11.06,
@@ -20428,11 +20428,11 @@
   "inv": 23
  },
  "KXHIGHTHOU-26DEC12-B75.5": {
-  "cash": 13.11,
+  "cash": 9.87,
   "city": "Houston",
-  "contracts": 67,
+  "contracts": 77,
   "day": "2026-12-12",
-  "inv": -41
+  "inv": -31
  },
  "KXHIGHTHOU-26DEC12-B77.5": {
   "cash": -4.16,
@@ -23783,9 +23783,9 @@
   "inv": -44
  },
  "KXHIGHTMIN-26DEC12-B41.5": {
-  "cash": 2.36,
+  "cash": 2.38,
   "city": "Minneapolis",
-  "contracts": 177,
+  "contracts": 197,
   "day": "2026-12-12",
   "inv": -5
  },
@@ -29147,11 +29147,11 @@
   "inv": 10
  },
  "KXHIGHTPHX-26DEC12-B68.5": {
-  "cash": 27.45,
+  "cash": 21.17,
   "city": "Phoenix",
-  "contracts": 89,
+  "contracts": 97,
   "day": "2026-12-12",
-  "inv": -41
+  "inv": -33
  },
  "KXHIGHTPHX-26DEC12-B70.5": {
   "cash": -1.99,
@@ -30833,11 +30833,11 @@
   "inv": -17
  },
  "KXHIGHTSAN-26DEC12-B69.5": {
-  "cash": 10.74,
+  "cash": 13.16,
   "city": "San Diego",
-  "contracts": 43,
+  "contracts": 47,
   "day": "2026-12-12",
-  "inv": -17
+  "inv": -21
  },
  "KXHIGHTSAN-26DEC12-B71.5": {
   "cash": -2.79,
@@ -32446,11 +32446,11 @@
   "inv": 10
  },
  "KXHIGHTSATX-26DEC12-B74.5": {
-  "cash": 19.21,
+  "cash": 15.16,
   "city": "San Antonio",
-  "contracts": 68,
+  "contracts": 78,
   "day": "2026-12-12",
-  "inv": -46
+  "inv": -36
  },
  "KXHIGHTSATX-26DEC12-B76.5": {
   "cash": 21.55,
@@ -34252,18 +34252,18 @@
   "inv": -9
  },
  "KXHIGHTSDF-26DEC12-B58.5": {
-  "cash": 7.78,
+  "cash": 5.76,
   "city": "Louisville",
-  "contracts": 40,
+  "contracts": 44,
   "day": "2026-12-12",
-  "inv": -16
+  "inv": -12
  },
  "KXHIGHTSDF-26DEC12-B60.5": {
-  "cash": -2.52,
+  "cash": -2.21,
   "city": "Louisville",
-  "contracts": 54,
+  "contracts": 55,
   "day": "2026-12-12",
-  "inv": 8
+  "inv": 7
  },
  "KXHIGHTSDF-26NOV01-B65.5": {
   "cash": 4.28,
