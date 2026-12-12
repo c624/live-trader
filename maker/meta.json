@@ -1,6 +1,6 @@
 {
- "last_tick": "2026-12-12T10:30:07+00:00",
- "quoted": 26,
+ "last_tick": "2026-12-12T10:35:50+00:00",
+ "quoted": 28,
  "series": {
   "KXHIGHAUS": "Austin",
   "KXHIGHCEBBR": "Brussels (\u00b0C)",
@@ -64,5 +64,5 @@
  },
  "series_at": 1797040835,
  "started": "2026-10-25T23:23:53+00:00",
- "ticks": 13300
+ "ticks": 13301
 }

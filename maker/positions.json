@@ -5649,11 +5649,11 @@
   "inv": 10
  },
  "KXHIGHLAX-26DEC12-B67.5": {
-  "cash": 4.45,
+  "cash": 0.1,
   "city": "Los Angeles",
-  "contracts": 68,
+  "contracts": 78,
   "day": "2026-12-12",
-  "inv": -12
+  "inv": -2
  },
  "KXHIGHLAX-26DEC12-B69.5": {
   "cash": 17.13,
