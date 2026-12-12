@@ -1,6 +1,6 @@
 # Slow Maker: paper market making on weather brackets
 
-Started 2026-10-25T23:23:53+00:00; tick 13299, 29 markets quoted now. Quotes 1c inside the best bid and ask, 10 a side, inventory capped at 50 per market, refreshed about every 5 minutes; maker fee charged on every fill.
+Started 2026-10-25T23:23:53+00:00; tick 13300, 26 markets quoted now. Quotes 1c inside the best bid and ask, 10 a side, inventory capped at 50 per market, refreshed about every 5 minutes; maker fee charged on every fill.
 
 **Verdict:** **Failed**: the 95% interval does not lie above zero.
 
@@ -8,7 +8,7 @@ Started 2026-10-25T23:23:53+00:00; tick 13299, 29 markets quoted now. Quotes 1c 
 |---|---|---|---|---|---|---|---|
 | 181469 | 729760 | $+12,330.16 | $3,293.66 | 1082 | -2.08c | -2.26c to -1.91c | 3659 |
 
-Markouts (mid after the fill against our price, per contract; negative means picked off): 5 min -0.98c over 729665, 60 min -1.35c over 728938.
+Markouts (mid after the fill against our price, per contract; negative means picked off): 5 min -0.98c over 729684, 60 min -1.35c over 728948.
 
 Settled P&L so far: $-14,771.22.
 
