@@ -15189,11 +15189,11 @@
   "inv": 2
  },
  "KXHIGHTDAL-26DEC12-B74.5": {
-  "cash": 13.64,
+  "cash": 13.29,
   "city": "Dallas",
-  "contracts": 86,
+  "contracts": 87,
   "day": "2026-12-12",
-  "inv": -30
+  "inv": -29
  },
  "KXHIGHTDAL-26DEC12-B76.5": {
   "cash": 11.06,
@@ -23783,11 +23783,11 @@
   "inv": -44
  },
  "KXHIGHTMIN-26DEC12-B41.5": {
-  "cash": 1.48,
+  "cash": 2.36,
   "city": "Minneapolis",
-  "contracts": 174,
+  "contracts": 177,
   "day": "2026-12-12",
-  "inv": -2
+  "inv": -5
  },
  "KXHIGHTMIN-26DEC12-B43.5": {
   "cash": -4.33,
@@ -32446,11 +32446,11 @@
   "inv": 10
  },
  "KXHIGHTSATX-26DEC12-B74.5": {
-  "cash": 19.62,
+  "cash": 19.21,
   "city": "San Antonio",
-  "contracts": 67,
+  "contracts": 68,
   "day": "2026-12-12",
-  "inv": -47
+  "inv": -46
  },
  "KXHIGHTSATX-26DEC12-B76.5": {
   "cash": 21.55,
@@ -39738,11 +39738,11 @@
   "inv": 10
  },
  "KXHIGHTTTN-26DEC12-B46.5": {
-  "cash": 4.96,
+  "cash": 4.53,
   "city": "Trenton, NJ",
-  "contracts": 23,
+  "contracts": 25,
   "day": "2026-12-12",
-  "inv": -23
+  "inv": -21
  },
  "KXHIGHTTTN-26DEC12-B48.5": {
   "cash": 3.11,
