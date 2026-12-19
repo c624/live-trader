@@ -1,18 +1,18 @@
 # Polymarket wallet watch (paper)
 
-Started 2026-10-06T18:39:55Z; last tick 2026-12-19T16:32:52Z, tick 21152. Watching 22 wallets fixed on 2026-10-06. $100 paper per copy at the live ask plus the taker fee; chases over 10c past the wallet's fill are skipped.
+Started 2026-10-06T18:39:55Z; last tick 2026-12-19T16:38:36Z, tick 21153. Watching 22 wallets fixed on 2026-10-06. $100 paper per copy at the live ask plus the taker fee; chases over 10c past the wallet's fill are skipped.
 
 **Verdict:** **Failed**: over 1775 copies the 95% interval (-10.0% to +1.6%) does not lie above zero.
 
 | Arm | Settled | W-L | Mean ROI | 95% interval | P&L | Open |
 |---|---|---|---|---|---|---|
-| Sports (judged) | 1775 | 1053-722 | -4.2% | -10.0% to +1.6% | $-7,503 | 6 |
+| Sports (judged) | 1775 | 1053-722 | -4.2% | -10.0% to +1.6% | $-7,503 | 7 |
 | Not sports (recorded, not judged) | 4274 | 1010-3264 | -43.2% | -48.2% to -38.1% | $-184,452 | 33 |
 | Same bets on Kalshi | 1205 | 695-510 | -6.4% | -11.8% to -0.9% | (Polymarket on the same 1205: -5.6%) | |
 
 **Closing line** (price at the last tick before the start, against the entry; 933 sports copies): ours -0.5c (band -0.7c to -0.3c), the wallets' own fills +0.3c; the price moved our way after 14% of copies. Beating the close is the early sign of an edge; it is recorded, not judged.
 
-Opening buys seen since the start: 18045 (too_small 7426, copied 6088, no_book 2193, skipped_chase 1453, closed_before_entry 766, priced_out 114, exited_before_entry 4, no_market 1). Sports copies with a Kalshi match: 1211 of 1781.
+Opening buys seen since the start: 18046 (too_small 7426, copied 6089, no_book 2193, skipped_chase 1453, closed_before_entry 766, priced_out 114, exited_before_entry 4, no_market 1). Sports copies with a Kalshi match: 1212 of 1782.
 
 ## By wallet
 
@@ -20,7 +20,7 @@ Opening buys seen since the start: 18045 (too_small 7426, copied 6088, no_book 2
 |---|---|---|---|---|---|
 | totoro3miyazaki | 85 | 85 | 44-41 | -6.0% | +10.0% |
 | joseph00677 | 23 | 23 | 10-13 | -23.9% | -11.0% |
-| 0x361b16e3 | 996 | 991 | 666-325 | -1.6% | +8.4% |
+| 0x361b16e3 | 997 | 991 | 666-325 | -1.6% | +8.4% |
 | Elaran1993 | 65 | 65 | 36-29 | +5.4% | +11.0% |
 | Papeasy | 4156 | 4156 | 938-3218 | -44.4% | n/a |
 | JnStrtPrdctnMrkts | 2 | 2 | 0-2 | -47.1% | +7.6% |
@@ -44,6 +44,7 @@ Opening buys seen since the start: 18045 (too_small 7426, copied 6088, no_book 2
 
 | Detected | Wallet | Bet | Ask | Kalshi | Result |
 |---|---|---|---|---|---|
+| 12-19T16:38 | 0x361b..74fe | Will Valencia CF win on 2026-12-19?: No | 99c | NO Valencia 99c | open |
 | 12-19T15:57 | 0x361b..74fe | Will Coventry City FC win on 2026-12-19?: No | 97c | NO Coventry 98c | open |
 | 12-19T15:51 | 0x361b..74fe | Will Manchester City FC vs. Hull City AFC end in a draw?: No | 93c | NO Tie 93c | open |
 | 12-19T15:39 | 0x361b..74fe | Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5: Under | 65c | NO Over 3.5 goals scored 66c | open |
@@ -68,4 +69,3 @@ Opening buys seen since the start: 18045 (too_small 7426, copied 6088, no_book 2
 | 12-18T23:30 | aenews2 | Teyonah Parris as Monica Rambeau?: Yes | 43c |  | part sold |
 | 12-18T19:15 | 0x361b..74fe | Exact Score: West Bromwich Albion FC 2 - 0 Sheffield United FC?: Yes | 9c | bet type not mapped to Kalshi | +949.7% (resolved) |
 | 12-18T18:56 | 0x361b..74fe | Will 1. FC Nürnberg vs. VfL Osnabrück end in a draw?: Yes | 47c | no matching Kalshi game | +107.3% (resolved) |
-| 12-18T18:08 | totoro3miyazaki | Will FC Bayern München win on 2026-12-18?: Yes | 76c | YES Bayern Munich 76c | +30.0% (resolved) |
