@@ -1,14 +1,14 @@
 # Polymarket wallet watch (paper)
 
-Started 2026-10-06T18:39:55Z; last tick 2026-12-19T16:44:18Z, tick 21154. Watching 22 wallets fixed on 2026-10-06. $100 paper per copy at the live ask plus the taker fee; chases over 10c past the wallet's fill are skipped.
+Started 2026-10-06T18:39:55Z; last tick 2026-12-19T16:50:03Z, tick 21155. Watching 22 wallets fixed on 2026-10-06. $100 paper per copy at the live ask plus the taker fee; chases over 10c past the wallet's fill are skipped.
 
-**Verdict:** **Failed**: over 1775 copies the 95% interval (-10.0% to +1.6%) does not lie above zero.
+**Verdict:** **Failed**: over 1777 copies the 95% interval (-10.0% to +1.5%) does not lie above zero.
 
 | Arm | Settled | W-L | Mean ROI | 95% interval | P&L | Open |
 |---|---|---|---|---|---|---|
-| Sports (judged) | 1775 | 1053-722 | -4.2% | -10.0% to +1.6% | $-7,503 | 7 |
+| Sports (judged) | 1777 | 1054-723 | -4.2% | -10.0% to +1.5% | $-7,552 | 5 |
 | Not sports (recorded, not judged) | 4274 | 1010-3264 | -43.2% | -48.2% to -38.1% | $-184,452 | 33 |
-| Same bets on Kalshi | 1205 | 695-510 | -6.4% | -11.8% to -0.9% | (Polymarket on the same 1205: -5.6%) | |
+| Same bets on Kalshi | 1207 | 696-511 | -6.4% | -11.8% to -0.9% | (Polymarket on the same 1207: -5.7%) | |
 
 **Closing line** (price at the last tick before the start, against the entry; 933 sports copies): ours -0.5c (band -0.7c to -0.3c), the wallets' own fills +0.3c; the price moved our way after 14% of copies. Beating the close is the early sign of an edge; it is recorded, not judged.
 
@@ -20,7 +20,7 @@ Opening buys seen since the start: 18046 (too_small 7426, copied 6089, no_book 2
 |---|---|---|---|---|---|
 | totoro3miyazaki | 85 | 85 | 44-41 | -6.0% | +10.0% |
 | joseph00677 | 23 | 23 | 10-13 | -23.9% | -11.0% |
-| 0x361b16e3 | 997 | 991 | 666-325 | -1.6% | +8.4% |
+| 0x361b16e3 | 997 | 993 | 667-326 | -1.7% | +8.4% |
 | Elaran1993 | 65 | 65 | 36-29 | +5.4% | +11.0% |
 | Papeasy | 4156 | 4156 | 938-3218 | -44.4% | n/a |
 | JnStrtPrdctnMrkts | 2 | 2 | 0-2 | -47.1% | +7.6% |
@@ -47,9 +47,9 @@ Opening buys seen since the start: 18046 (too_small 7426, copied 6089, no_book 2
 | 12-19T16:38 | 0x361b..74fe | Will Valencia CF win on 2026-12-19?: No | 99c | NO Valencia 99c | open |
 | 12-19T15:57 | 0x361b..74fe | Will Coventry City FC win on 2026-12-19?: No | 97c | NO Coventry 98c | open |
 | 12-19T15:51 | 0x361b..74fe | Will Manchester City FC vs. Hull City AFC end in a draw?: No | 93c | NO Tie 93c | open |
-| 12-19T15:39 | 0x361b..74fe | Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5: Under | 65c | NO Over 3.5 goals scored 66c | open |
+| 12-19T15:39 | 0x361b..74fe | Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5: Under | 65c | NO Over 3.5 goals scored 66c | -100.0% (resolved) |
 | 12-19T15:21 | 0x361b..74fe | Will Parma Calcio 1913 win on 2026-12-19?: No | 54c | NO Parma Calcio 53c | +80.4% (resolved) |
-| 12-19T15:08 | 0x361b..74fe | SV 07 Elversberg vs. Hamburger SV: O/U 2.5: Under | 65c | NO Over 2.5 goals scored 63c | open |
+| 12-19T15:08 | 0x361b..74fe | SV 07 Elversberg vs. Hamburger SV: O/U 2.5: Under | 65c | NO Over 2.5 goals scored 63c | +50.8% (resolved) |
 | 12-19T13:39 | 0x361b..74fe | Will Brentford FC vs. Newcastle United FC end in a draw?: No | 83c | NO Tie 84c | +19.5% (resolved) |
 | 12-19T13:16 | 0x361b..74fe | Will VfL Wolfsburg vs. DSC Arminia Bielefeld end in a draw?: Yes | 41c | no matching Kalshi game | +136.9% (resolved) |
 | 12-19T13:11 | 0x361b..74fe | Will Bolton Wanderers FC win on 2026-12-19?: No | 96c | NO Bolton 97c | +3.6% (resolved) |
