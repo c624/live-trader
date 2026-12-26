@@ -6,7 +6,7 @@ Started 2026-10-21T15:33:46+00:00. Rule: at 17:00 ET, buy 100 NO on every daily-
 
 | Settled | Losses | Mean per contract | 95% interval (city-days) | P&L | Open |
 |---|---|---|---|---|---|
-| 469 | 12 | -0.93c | -2.36c to +0.50c | $-435.17 | 1 |
+| 469 | 12 | -0.93c | -2.36c to +0.50c | $-435.17 | 6 |
 
 Backtest it is testing: +1.19c per contract (90% CI +0.37c to +1.90c) over 282 trades with 2 losses. One loss costs about 50 wins, so the loss rate decides it.
 
@@ -62,7 +62,6 @@ Backtest it is testing: +1.19c per contract (90% CI +0.37c to +1.90c) over 282 t
 
 | Day | Scanned at (ET) | Trades |
 |---|---|---|
-| 2026-12-16 | 17:02 | 8 |
 | 2026-12-17 | 17:05 | 7 |
 | 2026-12-18 | 17:05 | 2 |
 | 2026-12-19 | 17:00 | 4 |
@@ -72,4 +71,5 @@ Backtest it is testing: +1.19c per contract (90% CI +0.37c to +1.90c) over 282 t
 | 2026-12-23 | 17:01 | 11 |
 | 2026-12-24 | 17:03 | 6 |
 | 2026-12-25 | 17:03 | 4 |
+| 2026-12-26 | 17:02 | 5 |
 

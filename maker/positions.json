@@ -3949,18 +3949,18 @@
   "settled": "2026-12-26T13:44:02+00:00"
  },
  "KXHIGHCHI-26DEC26-B43.5": {
-  "cash": 9.51,
+  "cash": 18.79,
   "city": "Chicago",
-  "contracts": 601,
+  "contracts": 611,
   "day": "2026-12-26",
-  "inv": -33
+  "inv": -43
  },
  "KXHIGHCHI-26DEC26-B45.5": {
-  "cash": -12.93,
+  "cash": -13.66,
   "city": "Chicago",
-  "contracts": 509,
+  "contracts": 519,
   "day": "2026-12-26",
-  "inv": 39
+  "inv": 49
  },
  "KXHIGHCHI-26DEC26-B47.5": {
   "cash": 2.71,
@@ -6133,14 +6133,20 @@
   "city": "Seoul (\u00b0C)",
   "contracts": 7,
   "day": "2026-12-26",
-  "inv": 7
+  "held": 7,
+  "inv": 0,
+  "result": "no",
+  "settled": "2026-12-26T22:02:13+00:00"
  },
  "KXHIGHCRKSI-26DEC26-B-6.05": {
-  "cash": 31.91,
+  "cash": -15.09,
   "city": "Seoul (\u00b0C)",
   "contracts": 67,
   "day": "2026-12-26",
-  "inv": -47
+  "held": -47,
+  "inv": 0,
+  "result": "yes",
+  "settled": "2026-12-26T22:02:13+00:00"
  },
  "KXHIGHCRKSI-26DEC27-B5.95": {
   "cash": -0.83,
@@ -15823,11 +15829,11 @@
   "inv": 2
  },
  "KXHIGHPHIL-26DEC27-B48.5": {
-  "cash": -3.45,
+  "cash": -7.11,
   "city": "Philadelphia",
-  "contracts": 39,
+  "contracts": 49,
   "day": "2026-12-27",
-  "inv": 11
+  "inv": 21
  },
  "KXHIGHPHIL-26DEC27-B50.5": {
   "cash": -2.57,
@@ -29463,11 +29469,11 @@
   "inv": 35
  },
  "KXHIGHTHOU-26DEC27-B63.5": {
-  "cash": 19.14,
+  "cash": 25.78,
   "city": "Houston",
-  "contracts": 51,
+  "contracts": 61,
   "day": "2026-12-27",
-  "inv": -31
+  "inv": -41
  },
  "KXHIGHTHOU-26DEC27-B65.5": {
   "cash": 11.85,
@@ -31682,11 +31688,11 @@
   "inv": -2
  },
  "KXHIGHTLV-26DEC27-B59.5": {
-  "cash": 18.34,
+  "cash": 21.66,
   "city": "Las Vegas",
-  "contracts": 65,
+  "contracts": 80,
   "day": "2026-12-27",
-  "inv": -31
+  "inv": -36
  },
  "KXHIGHTLV-26DEC27-B61.5": {
   "cash": 0.99,
@@ -41430,11 +41436,11 @@
   "inv": -26
  },
  "KXHIGHTPHX-26DEC26-B68.5": {
-  "cash": 2.09,
+  "cash": 9.62,
   "city": "Phoenix",
-  "contracts": 568,
+  "contracts": 577,
   "day": "2026-12-26",
-  "inv": -24
+  "inv": -33
  },
  "KXHIGHTPHX-26DEC26-B70.5": {
   "cash": -5.72,
