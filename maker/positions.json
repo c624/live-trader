@@ -2550,11 +2550,11 @@
   "settled": "2027-01-02T13:15:31+00:00"
  },
  "KXHIGHAUS-27JAN02-B77.5": {
-  "cash": 2.1,
+  "cash": 5.97,
   "city": "Austin",
-  "contracts": 592,
+  "contracts": 600,
   "day": "2027-01-02",
-  "inv": -6
+  "inv": -14
  },
  "KXHIGHAUS-27JAN02-B79.5": {
   "cash": -1.46,
@@ -3364,11 +3364,11 @@
   "inv": -20
  },
  "KXHIGHCEDDB-27JAN02-B5.95": {
-  "cash": 0.09,
+  "cash": -0.42,
   "city": "Berlin (\u00b0C)",
-  "contracts": 6,
+  "contracts": 16,
   "day": "2027-01-02",
-  "inv": 4
+  "inv": 14
  },
  "KXHIGHCEGLL-26DEC17-B10.95": {
   "cash": -0.72,
@@ -6433,9 +6433,9 @@
   "inv": 25
  },
  "KXHIGHCHI-27JAN02-B40.5": {
-  "cash": 18.99,
+  "cash": 19.13,
   "city": "Chicago",
-  "contracts": 498,
+  "contracts": 518,
   "day": "2027-01-02",
   "inv": -30
  },
@@ -11608,11 +11608,11 @@
   "inv": -39
  },
  "KXHIGHDEN-27JAN02-B60.5": {
-  "cash": 15.64,
+  "cash": 12.29,
   "city": "Denver",
-  "contracts": 96,
+  "contracts": 106,
   "day": "2027-01-02",
-  "inv": -42
+  "inv": -32
  },
  "KXHIGHDEN-27JAN02-B62.5": {
   "cash": 12.57,
@@ -16108,11 +16108,11 @@
   "inv": 0
  },
  "KXHIGHMIA-27JAN02-B74.5": {
-  "cash": 23.06,
+  "cash": 13.64,
   "city": "Miami",
-  "contracts": 242,
+  "contracts": 252,
   "day": "2027-01-02",
-  "inv": -36
+  "inv": -26
  },
  "KXHIGHMIA-27JAN02-B76.5": {
   "cash": -7.45,
@@ -20712,11 +20712,11 @@
   "settled": "2027-01-02T13:03:30+00:00"
  },
  "KXHIGHPHIL-27JAN02-B41.5": {
-  "cash": 4.29,
+  "cash": 4.86,
   "city": "Philadelphia",
-  "contracts": 232,
+  "contracts": 242,
   "day": "2027-01-02",
-  "inv": -12
+  "inv": -22
  },
  "KXHIGHPHIL-27JAN02-B43.5": {
   "cash": 4.17,
@@ -20726,11 +20726,11 @@
   "inv": 2
  },
  "KXHIGHPHIL-27JAN02-B45.5": {
-  "cash": -2.26,
+  "cash": -2.4,
   "city": "Philadelphia",
-  "contracts": 72,
+  "contracts": 73,
   "day": "2027-01-02",
-  "inv": 12
+  "inv": 13
  },
  "KXHIGHPHIL-27JAN02-T48": {
   "cash": -0.52,
@@ -23149,11 +23149,11 @@
   "inv": -30
  },
  "KXHIGHTATL-27JAN02-T64": {
-  "cash": 23.76,
+  "cash": 32.71,
   "city": "Atlanta",
-  "contracts": 336,
+  "contracts": 346,
   "day": "2027-01-02",
-  "inv": -26
+  "inv": -36
  },
  "KXHIGHTATL-27JAN03-B53.5": {
   "cash": -1.83,
@@ -28230,11 +28230,11 @@
   "inv": -46
  },
  "KXHIGHTDAL-27JAN02-B76.5": {
-  "cash": 7.71,
+  "cash": 10.07,
   "city": "Dallas",
-  "contracts": 228,
+  "contracts": 238,
   "day": "2027-01-02",
-  "inv": -26
+  "inv": -36
  },
  "KXHIGHTDAL-27JAN02-B78.5": {
   "cash": -0.23,
@@ -28258,11 +28258,11 @@
   "inv": -9
  },
  "KXHIGHTDAL-27JAN03-B71.5": {
-  "cash": 7.35,
+  "cash": 9.21,
   "city": "Dallas",
-  "contracts": 38,
+  "contracts": 42,
   "day": "2027-01-03",
-  "inv": -18
+  "inv": -22
  },
  "KXHIGHTDAL-27JAN03-B73.5": {
   "cash": 2.07,
@@ -33382,11 +33382,11 @@
   "inv": -7
  },
  "KXHIGHTEWR-27JAN02-B42.5": {
-  "cash": -2.49,
+  "cash": -4.53,
   "city": "Newark, NJ (EWR)",
-  "contracts": 130,
+  "contracts": 140,
   "day": "2027-01-02",
-  "inv": 16
+  "inv": 26
  },
  "KXHIGHTEWR-27JAN02-B44.5": {
   "cash": 20.37,
@@ -35941,18 +35941,18 @@
   "inv": 23
  },
  "KXHIGHTHOU-27JAN02-B77.5": {
-  "cash": 7.9,
+  "cash": 9.63,
   "city": "Houston",
-  "contracts": 136,
+  "contracts": 138,
   "day": "2027-01-02",
-  "inv": -18
+  "inv": -20
  },
  "KXHIGHTHOU-27JAN02-B79.5": {
-  "cash": 1.5,
+  "cash": 1.36,
   "city": "Houston",
-  "contracts": 278,
+  "contracts": 279,
   "day": "2027-01-02",
-  "inv": 0
+  "inv": 1
  },
  "KXHIGHTHOU-27JAN02-T73": {
   "cash": -0.51,
@@ -38347,11 +38347,11 @@
   "inv": -31
  },
  "KXHIGHTLV-27JAN02-B55.5": {
-  "cash": 26.5,
+  "cash": 27.48,
   "city": "Las Vegas",
-  "contracts": 198,
+  "contracts": 202,
   "day": "2027-01-02",
-  "inv": -38
+  "inv": -42
  },
  "KXHIGHTLV-27JAN02-B57.5": {
   "cash": 3.99,
@@ -38361,11 +38361,11 @@
   "inv": -20
  },
  "KXHIGHTLV-27JAN02-T53": {
-  "cash": -4.45,
+  "cash": -4.7,
   "city": "Las Vegas",
-  "contracts": 99,
+  "contracts": 100,
   "day": "2027-01-02",
-  "inv": 27
+  "inv": 28
  },
  "KXHIGHTLV-27JAN03-B51.5": {
   "cash": -2.56,
@@ -43682,11 +43682,11 @@
   "inv": -1
  },
  "KXHIGHTNOLA-27JAN02-B72.5": {
-  "cash": 1.95,
+  "cash": -0.29,
   "city": "New Orleans",
-  "contracts": 172,
+  "contracts": 182,
   "day": "2027-01-02",
-  "inv": -8
+  "inv": 2
  },
  "KXHIGHTNOLA-27JAN02-B74.5": {
   "cash": 14.55,
@@ -46282,11 +46282,11 @@
   "inv": -42
  },
  "KXHIGHTOKC-27JAN02-B70.5": {
-  "cash": 1.07,
+  "cash": 0.76,
   "city": "Oklahoma City",
-  "contracts": 104,
+  "contracts": 108,
   "day": "2027-01-02",
-  "inv": -2
+  "inv": 2
  },
  "KXHIGHTOKC-27JAN03-B62.5": {
   "cash": 2.27,
@@ -54560,11 +54560,11 @@
   "inv": -50
  },
  "KXHIGHTSATX-27JAN02-B78.5": {
-  "cash": 7.68,
+  "cash": 4.39,
   "city": "San Antonio",
-  "contracts": 310,
+  "contracts": 319,
   "day": "2027-01-02",
-  "inv": -28
+  "inv": -19
  },
  "KXHIGHTSATX-27JAN02-B80.5": {
   "cash": 4.3,
@@ -62700,11 +62700,11 @@
   "inv": -42
  },
  "KXHIGHTSFO-27JAN02-B58.5": {
-  "cash": 2.58,
+  "cash": 4.74,
   "city": "San Francisco",
-  "contracts": 131,
+  "contracts": 141,
   "day": "2027-01-02",
-  "inv": -29
+  "inv": -39
  },
  "KXHIGHTSFO-27JAN03-B56.5": {
   "cash": -2.84,
@@ -65192,11 +65192,11 @@
   "inv": -31
  },
  "KXHIGHTTTN-27JAN02-B42.5": {
-  "cash": 27.38,
+  "cash": 26.73,
   "city": "Trenton, NJ",
-  "contracts": 123,
+  "contracts": 124,
   "day": "2027-01-02",
-  "inv": -39
+  "inv": -38
  },
  "KXHIGHTTTN-27JAN02-B44.5": {
   "cash": 7.6,
@@ -65206,11 +65206,11 @@
   "inv": -41
  },
  "KXHIGHTTTN-27JAN03-B40.5": {
-  "cash": 17.98,
+  "cash": 23.73,
   "city": "Trenton, NJ",
-  "contracts": 52,
+  "contracts": 62,
   "day": "2027-01-03",
-  "inv": -32
+  "inv": -42
  },
  "KXHIGHTTTN-27JAN03-B42.5": {
   "cash": -3.85,
